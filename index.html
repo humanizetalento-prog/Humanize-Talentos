@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Humanize Talentos | Agência de Consultoria</title>
+  <meta name="description" content="Humanize Talentos: Conectamos talentos às melhores oportunidades no mercado de trabalho." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Humanize Talentos">
+        <img src="assets/logo-humanize-talentos.png" alt="Humanize Talentos" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#vagas">Vagas</a>
+        <a href="#candidatos">Candidatos</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#processo">Processo</a>
+        <a href="#contato" class="nav-button">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="orb orb-three"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="pill">Agência de Consultoria • Recrutamento humanizado</span>
+          <h1>Conectamos talentos às melhores oportunidades no mercado de trabalho.</h1>
+          <p>
+            A Humanize Talentos ajuda candidatos a encontrarem novas oportunidades
+            e empresas a contratarem com mais agilidade, cuidado e confiança.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#cadastro" class="btn btn-primary">Cadastrar currículo</a>
+            <a href="#empresas" class="btn btn-ghost">Sou empresa</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <strong data-counter="250">0</strong>
+              <span>currículos no banco</span>
+            </div>
+            <div>
+              <strong data-counter="40">0</strong>
+              <span>empresas atendidas</span>
+            </div>
+            <div>
+              <strong data-counter="92">0</strong>
+              <span>% de agilidade</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="phone-card">
+            <div class="phone-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="logo-frame">
+              <img src="assets/logo-humanize-talentos.png" alt="Logo Humanize Talentos" />
+            </div>
+
+            <div class="notification-card card-one">
+              <span>Nova vaga</span>
+              <strong>Vendedor Interno</strong>
+              <small>Perfil compatível encontrado</small>
+            </div>
+
+            <div class="notification-card card-two">
+              <span>Candidato</span>
+              <strong>Currículo recebido</strong>
+              <small>Banco de talentos atualizado</small>
+            </div>
+
+            <div class="match-circle">
+              <span>Match</span>
+              <strong>98%</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section" aria-label="Diferenciais">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Recrutamento humanizado</span>
+          <span>Banco de talentos</span>
+          <span>Triagem de currículos</span>
+          <span>Divulgação de vagas</span>
+          <span>Contratações mais ágeis</span>
+          <span>Atendimento pelo WhatsApp</span>
+          <span>Recrutamento humanizado</span>
+          <span>Banco de talentos</span>
+          <span>Triagem de currículos</span>
+          <span>Divulgação de vagas</span>
+          <span>Contratações mais ágeis</span>
+          <span>Atendimento pelo WhatsApp</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="vagas" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="pill">Vagas abertas</span>
+          <h2>Oportunidades em destaque</h2>
+          <p>Confira as vagas disponíveis e envie seu interesse diretamente pelo WhatsApp da Humanize Talentos.</p>
+        </div>
+
+        <div class="filters reveal" id="filters">
+          <button class="filter-btn active" data-filter="todas">Todas</button>
+          <button class="filter-btn" data-filter="administrativo">Administrativo</button>
+          <button class="filter-btn" data-filter="comercial">Comercial</button>
+          <button class="filter-btn" data-filter="operacional">Operacional</button>
+        </div>
+
+        <div class="jobs-grid reveal" id="jobsGrid"></div>
+      </div>
+    </section>
+
+    <section id="candidatos" class="section dark-panel-section">
+      <div class="container split-grid">
+        <div class="reveal">
+          <span class="pill">Para candidatos</span>
+          <h2>Seu próximo emprego pode começar com um cadastro simples.</h2>
+          <p>
+            Cadastre seus dados, envie sua experiência e fique disponível para
+            oportunidades compatíveis com seu perfil profissional.
+          </p>
+          <a href="#cadastro" class="btn btn-primary">Entrar no banco de talentos</a>
+        </div>
+
+        <div class="feature-stack reveal">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Cadastro rápido</h3>
+              <p>O candidato informa seus dados principais e área de interesse.</p>
+            </div>
+          </article>
+
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Perfil analisado</h3>
+              <p>A consultoria avalia experiências e direciona para vagas compatíveis.</p>
+            </div>
+          </article>
+
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Contato humanizado</h3>
+              <p>O atendimento acontece de forma clara, acolhedora e objetiva.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="empresas" class="section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="pill">Para empresas</span>
+          <h2>Contrate melhor, com menos tempo perdido.</h2>
+          <p>
+            A Humanize Talentos apoia sua empresa na divulgação, triagem e seleção
+            de candidatos conforme o perfil de cada vaga.
+          </p>
+        </div>
+
+        <div class="services-grid reveal">
+          <article class="service-card">
+            <div class="service-icon">💼</div>
+            <h3>Recrutamento e seleção</h3>
+            <p>Busca de profissionais alinhados ao perfil da empresa.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">📋</div>
+            <h3>Triagem inteligente</h3>
+            <p>Organização de currículos para agilizar o processo seletivo.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">📣</div>
+            <h3>Divulgação de vagas</h3>
+            <p>Maior alcance para atrair candidatos qualificados.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🤝</div>
+            <h3>Banco de talentos</h3>
+            <p>Perfis disponíveis para contratações futuras e urgentes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo" class="section process">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="pill">Como funciona</span>
+          <h2>Um processo claro e dinâmico</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-line"></div>
+
+          <article class="timeline-item">
+            <span>1</span>
+            <h3>Vaga ou currículo</h3>
+            <p>A empresa informa a vaga ou o candidato realiza o cadastro.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span>2</span>
+            <h3>Análise de perfil</h3>
+            <p>Os dados são avaliados conforme área, experiência e disponibilidade.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span>3</span>
+            <h3>Encaminhamento</h3>
+            <p>Os perfis mais compatíveis são direcionados para as oportunidades.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span>4</span>
+            <h3>Conexão final</h3>
+            <p>Empresa e candidato seguem para entrevista e contratação.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cadastro" class="section form-section">
+      <div class="container form-grid">
+        <div class="reveal">
+          <span class="pill">Cadastro de currículo</span>
+          <h2>Entre para o banco de talentos da Humanize.</h2>
+          <p>
+            Preencha o formulário e envie seus dados diretamente pelo WhatsApp.
+            Depois, você pode anexar o currículo na conversa.
+          </p>
+
+          <div class="contact-panel">
+            <h3>Contatos da consultoria</h3>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/5551992189873" target="_blank">(51) 99218-9873</a></p>
+            <p><strong>Instagram:</strong> <a href="https://instagram.com/humanizetalentos" target="_blank">@humanizetalentos</a></p>
+            <p><strong>E-mail:</strong> <a href="mailto:humanizetalento@gmail.com">humanizetalento@gmail.com</a></p>
+            <p><strong>Endereço:</strong> Rua Osvaldo Aranha 1034, Sala 01, Venâncio Aires/RS</p>
+          </div>
+        </div>
+
+        <form class="smart-form reveal" id="talentForm">
+          <div class="form-row">
+            <label>
+              Nome completo
+              <input type="text" id="nome" placeholder="Digite seu nome" required />
+            </label>
+
+            <label>
+              WhatsApp
+              <input type="tel" id="whatsapp" placeholder="(51) 99218-9873" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Cidade
+              <input type="text" id="cidade" placeholder="Sua cidade" />
+            </label>
+
+            <label>
+              Área de interesse
+              <select id="area">
+                <option>Auxiliar de Limpeza</option>
+                <option>Vendedor com Experiência</option>
+                <option>Operador de Caixa</option>
+                <option>Vigilante</option>
+                <option>Serralheiro</option>
+                <option>Auxiliar Contábil</option>
+                <option>Auxiliar Financeiro</option>
+                <option>Auxiliar de Crédito</option>
+                <option>Vendedor Interno</option>
+                <option>Faxineira</option>
+                <option>Atendente de Padaria</option>
+                <option>Banco de talentos</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Experiência profissional
+            <textarea id="experiencia" rows="5" placeholder="Conte um pouco sobre sua experiência"></textarea>
+          </label>
+
+          <button class="btn btn-primary full" type="submit">Enviar cadastro pelo WhatsApp</button>
+          <small>O site não armazena dados. Ele abre uma mensagem pronta no WhatsApp.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container faq-grid">
+        <div class="reveal">
+          <span class="pill">Dúvidas rápidas</span>
+          <h2>Perguntas frequentes</h2>
+          <p>Respostas simples para candidatos e empresas.</p>
+        </div>
+
+        <div class="accordion reveal">
+          <button class="accordion-item">
+            <span>Como envio meu currículo?</span>
+            <strong>+</strong>
+          </button>
+          <div class="accordion-content">
+            <p>Você pode preencher o cadastro no site e enviar a mensagem pelo WhatsApp. Em seguida, anexe seu currículo na conversa.</p>
+          </div>
+
+          <button class="accordion-item">
+            <span>A Humanize cobra dos candidatos?</span>
+            <strong>+</strong>
+          </button>
+          <div class="accordion-content">
+            <p>Edite esta resposta conforme a política real da agência.</p>
+          </div>
+
+          <button class="accordion-item">
+            <span>Como uma empresa solicita candidatos?</span>
+            <strong>+</strong>
+          </button>
+          <div class="accordion-content">
+            <p>A empresa pode chamar pelo WhatsApp, informar o perfil da vaga e receber orientação sobre o processo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="final-cta">
+      <div class="container final-card reveal">
+        <div>
+          <span class="pill">Fale com a Humanize</span>
+          <h2>Pronto para conectar talentos e oportunidades?</h2>
+          <p>Use este site na bio do Instagram, no WhatsApp e nas divulgações das vagas.</p>
+        </div>
+
+        <a href="https://wa.me/5551992189873" target="_blank" class="btn btn-primary">Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/5551992189873" target="_blank" class="whatsapp-float" aria-label="Chamar no WhatsApp">
+    ✆
+  </a>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="assets/logo-humanize-talentos.png" alt="Humanize Talentos" />
+      <div class="footer-info">
+        <p>© 2026 Humanize Talentos. Todos os direitos reservados.</p>
+        <p>Rua Osvaldo Aranha 1034, Sala 01, Venâncio Aires/RS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
